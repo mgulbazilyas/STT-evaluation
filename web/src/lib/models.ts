@@ -88,10 +88,10 @@ export const MODELS: ModelConfig[] = [
     label: "Whisper large-v3-turbo q4f16 + glossary prompt",
     repo: "onnx-community/whisper-large-v3-turbo",
     variant: "glossary-prompt",
-    devices: ["webgpu"],
+    devices: ["webgpu", "wasm"],
     defaultDevices: ["webgpu"],
-    dtype: { webgpu: { encoder_model: "q4f16", decoder_model_merged: "q4f16" } },
-    approxMB: { webgpu: 370 + 194 },
+    dtype: { webgpu: { encoder_model: "q4f16", decoder_model_merged: "q4f16" }, wasm: { encoder_model: "q4", decoder_model_merged: "q4" } },
+    approxMB: { webgpu: 370 + 194, wasm: 425 + 334 },
   }),
   W({
     id: "whisper-large-v3-turbo-fp16",
