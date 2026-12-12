@@ -1,0 +1,188 @@
+# One term per line. Lines starting with # are sections or comments.
+# Whisper takes ~223 prompt tokens, so order = priority: [names], then the section of the spoken language.
+
+[names]
+KUKA
+Festo
+Siemens
+Rittal
+Beckhoff
+Harting
+Murrelektronik
+Phoenix Contact
+Inventor
+Autodesk Inventor
+Teamcenter
+Siemens Teamcenter
+Cadenas
+iProperties
+
+[de]
+Wissenseintrag
+Maschine
+Station
+Baugruppe
+Hauptbaugruppe
+Unterbaugruppe
+Kaufbaugruppe
+Grundgestell
+Schutzeinhausung
+Greiferstation
+Greiferbacken
+Wechselteile
+Werkstück
+Taktzeit
+Produktvarianz
+Produktionsumgebung
+Wiederverwendung
+Referenzlösung
+Sicherheitsaspekte
+Stückliste
+Stücklistenposition
+Normteile
+Zeichnungsnummer
+Vorkommensnummer
+Bestellnummer
+CAD-Import
+Schaltschrank
+Zylinderschrauben
+Schweißbaugruppe
+Anzugsmoment
+Newtonmeter
+Pneumatikzylinder
+Wissensdatenbank
+Sondermaschinenbau
+Vorrichtung
+Ersatzteil
+Elektrostückliste
+Mechanikstückliste
+Hydraulik
+Pneumatik
+Klemmen
+Sensoren
+Laufnummer
+Variantennummer
+Werkskennbuchstabe
+Arbeitsbaugruppe
+Lehre
+Sonderlösung
+Fertigungsteil
+Fertigungslinie
+Funktionsbaugruppe
+Übersichtsbaugruppe
+Einstellteile
+Prozessablauf
+Inventarnummer
+Energiekette
+Verschleißteil
+Wissensbasis
+Kaufteil
+
+[en]
+Engineering Knowledge Advisor
+knowledge item
+knowledge base
+machine
+production line
+assembly group
+main assembly
+sub-assembly
+functional assembly
+purchased assembly
+base frame
+guarding
+gripper station
+gripper jaws
+change parts
+setup parts
+workpiece
+gauge
+cycle time
+process flow
+product variance
+production environment
+design reuse
+reference solution
+safety aspects
+bill of materials
+BOM position
+electrical BOM
+standard parts
+purchased part
+DIN
+ISO
+drawing number
+sequence number
+occurrence number
+order number
+CAD import
+STEP file
+Nm
+mm
+bar
+°C
+assembly
+part
+element
+leaf
+body
+module
+sub-module
+function tag
+machine structure
+machine-scoped knowledge
+engineering knowledge
+global rules
+knowledge graph
+knowledge database
+domain expert
+design engineer
+contributor
+creator
+searcher
+basic user
+author
+external service provider
+production equipment
+manufactured part
+mechanical BOM
+manufacturer code
+SIE
+RIT
+HAR
+MURR
+FES
+PXC
+BECK
+counter number
+element grouping
+duplicate linking
+hierarchy-based classification
+naming-based classification
+metadata enrichment
+REACH
+SVHC
+CAS
+SCIP
+knowledge bucket
+working assembly
+overview assembly
+one-off solution
+sourcing type
+plant letter
+variant number
+where-used search
+JT file
+inventory number
+procurement parts list
+CAD file
+Change part
+Design
+Drawing
+Inventor assembly file
+Inventor part file
+Knowledge
+Product
+Search
+Setup part
+Standard part

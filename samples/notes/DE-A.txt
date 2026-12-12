@@ -1,0 +1,1 @@
+An Station 85 nutzt die Greiferstation Wechselteile für jedes Werkstück. Die Greiferbacken werden getauscht, wenn die Maschine auf eine andere Produktvarianz umgestellt wird. Die Taktzeit liegt bei 12,5 Sekunden pro Werkstück.

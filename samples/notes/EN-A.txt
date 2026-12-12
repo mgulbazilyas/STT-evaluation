@@ -1,0 +1,1 @@
+On station 85, the gripper station uses change parts for each workpiece. The gripper jaws are swapped when the machine switches product variance. Cycle time is 12.5 seconds per workpiece.

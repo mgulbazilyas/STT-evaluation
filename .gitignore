@@ -1,0 +1,17 @@
+# company data and everything derived from it stays local
+private/
+private*.zip
+results/
+# tools, builds, caches
+.tools/
+.cache/
+.venv/
+node_modules/
+web/dist/
+web/public/ort/
+web/public/audio/
+web/public/glossary_words.txt
+*.tsbuildinfo
+.env*
+__pycache__/
+.DS_Store
